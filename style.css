@@ -156,6 +156,11 @@ textarea:focus-visible {
   font-size: 0.78rem;
 }
 
+.btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
 /* ==========================================================================
    HEADER — CLEAN WHITE TWO-ROW CORPORATE LAYOUT (LIKE GMCO)
    ========================================================================== */
@@ -611,23 +616,22 @@ textarea:focus-visible {
 
 .hero-controls-inner {
   display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 16px;
+  align-items: center;
+  justify-content: center;
 }
 
 .hero-dots {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 16px;
 }
 
 .hero-dot {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 6px;
-  padding: 0;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 0;
   background: none;
   border: 0;
   color: rgba(255, 255, 255, 0.65);
@@ -635,13 +639,6 @@ textarea:focus-visible {
 
 .hero-dot.is-active {
   color: var(--primary);
-}
-
-.hero-dot-num {
-  font-family: var(--font-display);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
 }
 
 .hero-dot-bar {
@@ -666,43 +663,6 @@ textarea:focus-visible {
 @keyframes heroBarFill {
   from { width: 0; }
   to { width: 100%; }
-}
-
-.hero-scroll-cue {
-  display: none;
-  align-items: center;
-  gap: 10px;
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.78);
-}
-
-.hero-scroll-cue:hover {
-  color: var(--primary);
-}
-
-.scroll-line {
-  display: inline-block;
-  width: 34px;
-  height: 1px;
-  background-color: var(--primary);
-  position: relative;
-  overflow: hidden;
-}
-
-.scroll-line::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background-color: var(--white);
-  animation: scrollLineGlide 2.2s ease-in-out infinite;
-}
-
-@keyframes scrollLineGlide {
-  0% { transform: translateX(-100%); }
-  100% { transform: translateX(100%); }
 }
 
 /* Subtle Corporate Scroll-Reveal Motion */
@@ -1707,6 +1667,108 @@ textarea:focus-visible {
   color: #A62626;
 }
 
+/* ==========================================================================
+   FAQ (TEZ-TEZ VERİLƏN SUALLAR — ƏLAQƏ SƏHİFƏSİ)
+   ========================================================================== */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faq-item {
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-left: 3px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.faq-item.is-open {
+  border-left-color: var(--primary);
+}
+
+.faq-question-heading {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.faq-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 22px;
+  background: none;
+  border: 0;
+  text-align: left;
+  color: var(--dark);
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.45;
+  transition: color 0.18s ease;
+}
+
+.faq-trigger:hover {
+  color: var(--primary-dark-text);
+}
+
+.faq-num {
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--primary-dark-text);
+  flex-shrink: 0;
+}
+
+.faq-question-text {
+  flex: 1;
+}
+
+.faq-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  background-color: var(--light);
+  border: 1px solid var(--border);
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--dark);
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.faq-item.is-open .faq-icon {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: var(--dark);
+}
+
+.faq-answer-wrap {
+  padding: 0 20px 20px;
+}
+
+@media (min-width: 640px) {
+  .faq-answer-wrap {
+    padding: 0 22px 22px 54px;
+  }
+}
+
+.faq-answer-wrap[hidden] {
+  display: none;
+}
+
+.faq-answer {
+  font-size: 0.94rem;
+  color: var(--text-muted);
+  line-height: 1.75;
+  max-width: 820px;
+}
+
 .img-fallback {
   width: 100%;
   height: 100%;
@@ -1958,10 +2020,6 @@ textarea:focus-visible {
     display: inline-flex;
   }
 
-  .hero-scroll-cue {
-    display: inline-flex;
-  }
-
   .section {
     padding: 92px 0;
   }
@@ -2053,4 +2111,8 @@ textarea:focus-visible {
     animation: none;
     width: 100%;
   }
+}
+
+.page-loader {
+  min-height: 60vh;
 }
