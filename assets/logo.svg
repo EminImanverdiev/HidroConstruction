@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" role="img" aria-label="Hidro Construction MMC loqosu">
+  <defs>
+    <linearGradient id="hcGoldFace" x1="28" y1="22" x2="212" y2="214" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7DC82"/>
+      <stop offset="32%" stop-color="#E7B73B"/>
+      <stop offset="68%" stop-color="#B7811A"/>
+      <stop offset="100%" stop-color="#F2CA5B"/>
+    </linearGradient>
+    <linearGradient id="hcGoldHighlight" x1="40" y1="30" x2="200" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF0B5"/>
+      <stop offset="50%" stop-color="#E7B73B"/>
+      <stop offset="100%" stop-color="#9A6810"/>
+    </linearGradient>
+    <linearGradient id="hcPlinthTop" x1="36" y1="162" x2="204" y2="174" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C89322"/>
+      <stop offset="50%" stop-color="#F1C958"/>
+      <stop offset="100%" stop-color="#B07A16"/>
+    </linearGradient>
+    <linearGradient id="hcPlinthSide" x1="188" y1="162" x2="206" y2="204" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E7B73B"/>
+      <stop offset="100%" stop-color="#87580B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Pure white background -->
+  <rect width="240" height="240" fill="#FFFFFF"/>
+
+  <!-- Gold outer square frame matching the photo -->
+  <rect x="14" y="14" width="212" height="212" stroke="url(#hcGoldHighlight)" stroke-width="3.6" fill="#FFFFFF"/>
+
+  <!-- H: Left angled tower -->
+  <path d="M58 164V78L84 58V164H58Z" fill="url(#hcGoldFace)"/>
+  <path d="M58 78L84 58V63L62 80V164H58V78Z" fill="#FFF1BC" fill-opacity="0.55"/>
+
+  <!-- H: Taller right angled tower -->
+  <path d="M90 164V50L117 29V164H90Z" fill="url(#hcGoldFace)"/>
+  <path d="M90 50L117 29V34L94 52V164H90V50Z" fill="#FFF1BC" fill-opacity="0.55"/>
+
+  <!-- H: Horizontal connecting louver bars -->
+  <rect x="78" y="102" width="21" height="3.8" fill="#FFFFFF"/>
+  <rect x="78" y="107.5" width="21" height="3.8" fill="#E7B73B"/>
+  <rect x="78" y="113" width="21" height="3.8" fill="#FFFFFF"/>
+  <rect x="78" y="118.5" width="21" height="3.8" fill="#E7B73B"/>
+
+  <!-- C: Left angled tower stem -->
+  <path d="M126 164V66L152 46V164H126Z" fill="url(#hcGoldFace)"/>
+  <path d="M126 66L152 46V51L130 68V164H126V66Z" fill="#FFF1BC" fill-opacity="0.5"/>
+
+  <!-- C: Upper & lower angled jaws -->
+  <path d="M152 57L180 78V98H152V57Z" fill="url(#hcGoldFace)"/>
+  <path d="M152 142H180V164H152V142Z" fill="url(#hcGoldFace)"/>
+
+  <!-- C: Inner architectural horizontal louvers -->
+  <rect x="145" y="101" width="29" height="3" fill="#C99220"/>
+  <rect x="145" y="107" width="29" height="3" fill="#E7B73B"/>
+  <rect x="145" y="113" width="29" height="3" fill="#C99220"/>
+  <rect x="145" y="119" width="29" height="3" fill="#E7B73B"/>
+  <rect x="145" y="125" width="29" height="3" fill="#C99220"/>
+  <rect x="145" y="131" width="29" height="3" fill="#E7B73B"/>
+  <rect x="145" y="137" width="29" height="3" fill="#C99220"/>
+
+  <!-- 3D Beveled Plinth -->
+  <path d="M36 173L54 162H186L204 173H36Z" fill="url(#hcPlinthTop)"/>
+  <path d="M188 173L204 162V193L188 205V173Z" fill="url(#hcPlinthSide)"/>
+  <rect x="36" y="173" width="152" height="32" fill="#FFFFFF" stroke="url(#hcGoldHighlight)" stroke-width="2.6"/>
+
+  <!-- HIDRO CONSTRUCTION Nameplate -->
+  <text
+    x="112"
+    y="194"
+    text-anchor="middle"
+    fill="#8C6011"
+    font-family="Plus Jakarta Sans, Inter, Arial, sans-serif"
+    font-size="11.2"
+    font-weight="800"
+    letter-spacing="0.65"
+  >HIDRO CONSTRUCTION</text>
+</svg>

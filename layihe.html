@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layihə detalları | Hidro Construction MMC</title>
+  <meta name="description" content="Hidro Construction MMC layihə detalları, iş həcmi, foto və video qalereya.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="projects">
+  <a class="skip-link" href="#main-content">Əsas məzmuna keç</a>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <div id="project-detail-root">
+      <section class="page-banner">
+        <img src="assets/hero.jpg" alt="" class="page-banner-bg" aria-hidden="true">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Yol göstərici">
+            <a href="index.html">Ana səhifə</a>
+            <span class="breadcrumb-sep">/</span>
+            <a href="layiheler.html">Layihələr</a>
+            <span class="breadcrumb-sep">/</span>
+            <span class="breadcrumb-current" id="detail-breadcrumb-title">Layihə</span>
+          </nav>
+          <h1 class="page-title" id="detail-title">Layihə</h1>
+          <p class="page-subtitle" id="detail-subtitle"></p>
+        </div>
+      </section>
+
+      <section class="section bg-white">
+        <div class="container">
+          <figure class="detail-hero-figure">
+            <div class="detail-hero-wrap" id="detail-hero-wrap"></div>
+            <figcaption class="detail-figcaption">
+              <span id="detail-hero-caption"></span>
+            </figcaption>
+          </figure>
+
+          <div class="detail-grid">
+            <div>
+              <h2 class="detail-subhead">Layihə haqqında</h2>
+              <p class="lead-paragraph" id="detail-overview"></p>
+
+              <h2 class="detail-subhead detail-subhead-spaced">İşlərin əhatə dairəsi</h2>
+              <ul class="scope-list" id="detail-scope"></ul>
+            </div>
+
+            <aside class="spec-box">
+              <h2 class="spec-box-title">Layihə məlumatları</h2>
+              <dl class="spec-list">
+                <div class="spec-row">
+                  <dt>Kateqoriya</dt>
+                  <dd id="spec-category"></dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Ünvan</dt>
+                  <dd id="spec-location"></dd>
+                </div>
+                <div class="spec-row">
+                  <dt>İl</dt>
+                  <dd id="spec-year"></dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Status</dt>
+                  <dd id="spec-status"></dd>
+                </div>
+              </dl>
+
+              <div class="spec-actions">
+                <a href="elaqe.html#whatsapp" class="btn btn-primary" id="detail-whatsapp-btn">
+                  Oxşar layihə üçün yazın
+                </a>
+                <a href="layiheler.html" class="btn btn-outline-dark">
+                  Bütün layihələrə qayıt
+                </a>
+              </div>
+            </aside>
+          </div>
+
+          <div class="project-video-block" id="detail-video-slot" hidden></div>
+
+          <div class="detail-gallery-section">
+            <h2 class="detail-subhead">Foto qalereya</h2>
+            <div class="detail-gallery-grid" id="detail-gallery-grid"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script src="script.js"></script>
+</body>
+</html>

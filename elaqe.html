@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Əlaqə | Hidro Construction MMC</title>
+  <meta name="description" content="Hidro Construction MMC əlaqə məlumatları: telefon, e-poçt, ünvan, iş saatları, WhatsApp və müraciət formu.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main-content">Əsas məzmuna keç</a>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <img src="assets/banner-contact.jpg" alt="" class="page-banner-bg" aria-hidden="true">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Yol göstərici">
+          <a href="index.html">Ana səhifə</a>
+          <span class="breadcrumb-sep">/</span>
+          <span class="breadcrumb-current">Əlaqə</span>
+        </nav>
+        <h1 class="page-title">Əlaqə</h1>
+        <p class="page-subtitle">
+          Layihə sorğuları və əməkdaşlıq təklifləri üçün əlaqə məlumatlarımızdan və ya müraciət formundan istifadə edin.
+        </p>
+      </div>
+    </section>
+
+    <section class="section bg-white">
+      <div class="container">
+        <div class="contact-layout">
+          <div>
+            <dl class="contact-list">
+              <div class="contact-item">
+                <dt>Telefon</dt>
+                <dd id="contact-phone">+994 12 409 55 55</dd>
+              </div>
+              <div class="contact-item">
+                <dt>E-poçt</dt>
+                <dd id="contact-email">info@hidroconstruction.az</dd>
+              </div>
+              <div class="contact-item">
+                <dt>Ünvan</dt>
+                <dd id="contact-address">Bakı şəhəri, Heydər Əliyev prospekti 152, AZ1029</dd>
+              </div>
+              <div class="contact-item">
+                <dt>İş saatları</dt>
+                <dd id="contact-hours">B.e – Cümə: 09:00 – 18:00 | Şənbə: 09:00 – 13:00</dd>
+              </div>
+            </dl>
+
+            <div class="contact-whatsapp" id="whatsapp">
+              <p class="contact-wa-note" id="whatsapp-status">
+                Sürətli əlaqə üçün birbaşa WhatsApp vasitəsilə yaza bilərsiniz.
+              </p>
+              <div id="whatsapp-action-slot"></div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap">
+            <h2 class="form-title">Müraciət göndərin</h2>
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="field-name">Ad və Soyad *</label>
+                  <input type="text" id="field-name" name="name" required autocomplete="name">
+                </div>
+                <div class="form-group">
+                  <label for="field-phone">Telefon *</label>
+                  <input type="tel" id="field-phone" name="phone" required placeholder="+994 __ ___ __ __" autocomplete="tel">
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="field-email">E-poçt *</label>
+                  <input type="email" id="field-email" name="email" required autocomplete="email">
+                </div>
+                <div class="form-group">
+                  <label for="field-subject">Mövzu</label>
+                  <select id="field-subject" name="subject">
+                    <option value="Yeni tikinti">Yeni tikinti</option>
+                    <option value="Hidrotexniki qurğular">Hidrotexniki qurğular</option>
+                    <option value="Əsaslı təmir və yenidənqurma">Əsaslı təmir və yenidənqurma</option>
+                    <option value="Ərazi abadlaşdırılması">Ərazi abadlaşdırılması</option>
+                    <option value="Digər sorğu">Digər sorğu</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="field-message">Mesajınız *</label>
+                <textarea id="field-message" name="message" rows="5" required></textarea>
+              </div>
+
+              <div class="form-footer">
+                <button type="submit" class="btn btn-primary">Sorğunu göndər</button>
+                <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="contact-map-section">
+          <iframe
+            title="Hidro Construction MMC — Bakı ofisi xəritəsi"
+            class="contact-map-frame"
+            loading="lazy"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=49.845%2C40.390%2C49.915%2C40.425&layer=mapnik"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script src="script.js"></script>
+</body>
+</html>
