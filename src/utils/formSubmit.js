@@ -18,8 +18,8 @@ function formatBakuTimestamp() {
 }
 
 /**
- * Sends form submissions directly to Google Sheets via Google Apps Script Web App.
- * Uses `text/plain;charset=utf-8` to avoid CORS preflight failures on Apps Script endpoints.
+ * Sends form submissions directly to email (formatted as an HTML table) via Google Apps Script Web App.
+ * Uses `mode: 'no-cors'` + `text/plain;charset=utf-8` to work reliably across all browsers without CORS issues.
  */
 export async function submitFormToSheet({
   formType,
@@ -29,12 +29,16 @@ export async function submitFormToSheet({
   subject,
   message,
 }) {
-  const webhookUrl = (siteConfig.forms?.googleSheetsWebhookUrl || '').trim();
+  const webhookUrl = (
+    siteConfig.forms?.webhookUrl ||
+    siteConfig.forms?.googleSheetsWebhookUrl ||
+    ''
+  ).trim();
   if (!webhookUrl) {
     return {
       ok: false,
       error:
-        'Google Sheets linki hələ qoşulmayıb. src/data/siteData.js faylında googleSheetsWebhookUrl sahəsinə Web App URL-ni əlavə edin.',
+        'Form göndərmə linki hələ qoşulmayıb. src/data/siteData.js faylında forms.webhookUrl sahəsini doldurun.',
     };
   }
 

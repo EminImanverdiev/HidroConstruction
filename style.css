@@ -112,7 +112,7 @@ textarea:focus-visible {
   letter-spacing: 0.05em;
   text-transform: uppercase;
   border: 1px solid transparent;
-  border-radius: 0;
+  border-radius: 999px;
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
   text-align: center;
   white-space: nowrap;
@@ -1665,6 +1665,272 @@ textarea:focus-visible {
 
 .form-feedback.is-error {
   color: #A62626;
+}
+
+/* ==========================================================================
+   MODERN CONTACT BLOCK (ƏLAQƏ — İNFO + FORM KARTI)
+   ========================================================================== */
+.cx-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.cx-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--dark);
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.cx-badge svg {
+  width: 14px;
+  height: 14px;
+  color: var(--primary-dark-text);
+}
+
+.cx-heading {
+  margin-top: 20px;
+  font-size: clamp(2rem, 4vw, 2.9rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  color: var(--dark);
+  max-width: 460px;
+}
+
+.cx-lead {
+  margin-top: 18px;
+  max-width: 420px;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+}
+
+.cx-list {
+  list-style: none;
+  margin: 36px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.cx-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.cx-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background-color: #FBF3DD;
+  color: var(--primary-dark-text);
+}
+
+.cx-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.cx-icon-wa {
+  background-color: #E6F6EC;
+  color: #1E8E4A;
+}
+
+.cx-item-label {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+
+.cx-item-value {
+  display: block;
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.cx-item-value-sm {
+  font-size: 0.92rem;
+}
+
+a.cx-item-value:hover {
+  color: var(--primary-dark-text);
+}
+
+.cx-wa-link {
+  color: #1E8E4A;
+}
+
+a.cx-wa-link:hover {
+  color: #156B37;
+}
+
+/* Form card */
+.cx-card {
+  background-color: #F8F8F6;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 28px 22px;
+}
+
+.cx-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.cx-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.cx-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.cx-field label {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.cx-field input,
+.cx-field select,
+.cx-field textarea {
+  width: 100%;
+  padding: 11px 14px;
+  font-size: 0.92rem;
+  color: var(--dark);
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.cx-field textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.cx-field input::placeholder,
+.cx-field textarea::placeholder {
+  color: #9A9A94;
+}
+
+.cx-field input:focus,
+.cx-field select:focus,
+.cx-field textarea:focus,
+.cx-phone:focus-within {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(231, 183, 59, 0.22);
+}
+
+.cx-phone {
+  display: flex;
+  align-items: stretch;
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.cx-phone-prefix {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 12px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--dark);
+  border-right: 1px solid var(--border);
+  background-color: var(--white);
+  white-space: nowrap;
+}
+
+.cx-flag {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.cx-field .cx-phone input {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.cx-field .cx-phone input:focus {
+  box-shadow: none;
+}
+
+.cx-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.cx-submit {
+  padding: 11px 26px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--dark);
+  background-color: var(--primary);
+  border: 0;
+  border-radius: 8px;
+  box-shadow: 0 6px 16px rgba(231, 183, 59, 0.35);
+  transition: background-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.cx-submit:hover {
+  background-color: var(--primary-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(231, 183, 59, 0.42);
+}
+
+.cx-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+@media (min-width: 640px) {
+  .cx-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cx-card {
+    padding: 32px 30px;
+  }
+}
+
+@media (min-width: 1080px) {
+  .cx-layout {
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 72px;
+    align-items: center;
+  }
 }
 
 /* ==========================================================================

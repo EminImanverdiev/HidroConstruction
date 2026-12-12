@@ -23,12 +23,11 @@ export const siteConfig = {
   },
   forms: {
     /**
-     * Google Sheets (Apps Script) Web App URL-ni bura yapışdırın.
-     * Quraşdırma faylı: google-apps-script.gs
-     * Məsələn: 'https://script.google.com/macros/s/AKfycb.../exec'
+     * Form müraciətlərini cədvəl formatında e-poçta göndərən Apps Script Web App URL-i.
+     * Quraşdırma faylı: google-apps-script.gs (Google Sheets tələb olunmur).
      */
-    googleSheetsWebhookUrl:
-      'https://script.google.com/macros/s/AKfycbyrOY2KrYtzaLOFn0lgr1-7W2_Lzy0T4c30fyFQFKClfcFDKx6BF6vme5kcOKmq9WxxWA/exec',
+    webhookUrl:
+      'https://script.google.com/macros/s/AKfycbw0wHuWZmzidrrkjMw7v3OBkHSOiVnT5R_byn_KkYH_ylubsmeYd7sbXctnzMc9Q2TM/exec',
   },
   stats: [
     { value: '10+', label: 'İllik tikinti və mühəndislik təcrübəsi' },
